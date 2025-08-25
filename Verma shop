@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verma Shop</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+      color: #333;
+    }
+    header {
+      background: #2e7d32;
+      color: white;
+      padding: 15px;
+      text-align: center;
+    }
+    header img {
+      width: 80px;
+      display: block;
+      margin: auto;
+    }
+    nav {
+      background: #388e3c;
+      padding: 10px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .hero {
+      background: url('https://images.unsplash.com/photo-1606788075761-7c1f1bcbb157?auto=format&fit=crop&w=1350&q=80') no-repeat center center/cover;
+      color: white;
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+    }
+    .container {
+      padding: 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+      overflow: hidden;
+      text-align: center;
+      padding: 15px;
+    }
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    footer {
+      background: #2e7d32;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="A_logo_for_%22Verma_Shop%22_features_a_circular_emblem.png" alt="Verma Shop Logo">
+    <h1>Verma Shop</h1>
+    <p>ताज़ा और शुद्ध कृषि उत्पाद सीधे किसानों से</p>
+  </header>
+
+  <nav>
+    <a href="#">होम</a>
+    <a href="#">प्रोडक्ट्स</a>
+    <a href="#">हमारे बारे में</a>
+    <a href="#">संपर्क</a>
+  </nav>
+
+  <section class="hero">
+    <h1>किसानों से सीधे, आपके लिए</h1>
+    <p>सब्ज़ियाँ, फल, अनाज और बहुत कुछ</p>
+  </section>
+
+  <div class="container">
+    <h2>हमारे प्रोडक्ट्स</h2>
+    <div class="products">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1603052875332-cdbe6c9c35a9?auto=format&fit=crop&w=800&q=80" alt="Sabzi">
+        <h3>ताज़ी सब्ज़ियाँ</h3>
+        <p>सीधे खेतों से आपके घर तक।</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1576402187874-622aefc60fc3?auto=format&fit=crop&w=800&q=80" alt="Fruits">
+        <h3>ताज़े फल</h3>
+        <p>मीठे और रसदार मौसमी फल।</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1592924357228-91a0bb888dea?auto=format&fit=crop&w=800&q=80" alt="Grains">
+        <h3>अनाज</h3>
+        <p>गेंहू, चावल, दाल और बहुत कुछ।</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1587731543856-81f8c9340a6d?auto=format&fit=crop&w=800&q=80" alt="Milk">
+        <h3>दूध व डेयरी</h3>
+        <p>शुद्ध और ताज़ा दूध व उत्पाद।</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 Verma Shop | संपर्क: +91-9876543210</p>
+  </footer>
+</body>
+</html>
